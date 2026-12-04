@@ -1,0 +1,21 @@
+# Sanitized provider example for the native-media route.
+# Replace <model-id>, <model-name> and LOCAL_API_KEY with your own values.
+# The baseURL is the plug-in listener, not the model server.
+
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      local:
+        displayName: <model-name>
+        apiKeyEnv: LOCAL_API_KEY
+        api: openai-completions
+        baseURL: http://127.0.0.1:8799/plugin/native-video/v1
+        models:
+          - id: <model-id>
+            name: <model-name>
+            contextWindow: 131072
+            maxTokens: 32768
+            input:
+              - text
+              - image

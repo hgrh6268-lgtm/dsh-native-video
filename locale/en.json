@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Native video input",
+    "description": "A loopback pass-through for video-capable OpenAI-compatible endpoints. Point a model provider's base URL at this plugin's route, attach a video as a file, and the outgoing chat request carries the original video as a native video_url content part instead of a file-path text handle. DSH itself never learns the video modality: the plugin rewrites the request on the way out, verifies the stored file's size and SHA-256 against the handle, and forwards the response stream untouched. Nothing is transcribed, sampled, or re-encoded, so the endpoint decodes the video with its own vision pipeline. Requires the endpoint to accept video_url parts (llama.cpp with a video-capable mmproj does); audio is not sent, because the same endpoint reports audio: false."
+  }
+}

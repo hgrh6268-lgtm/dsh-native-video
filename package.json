@@ -1,0 +1,64 @@
+{
+  "name": "dsh-native-video",
+  "version": "1.1.1",
+  "type": "module",
+  "description": "Native video input for DeepSeek Harness: turn an attached video into a video_url part for OpenAI-compatible multimodal endpoints such as llama.cpp with a video mmproj.",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "llm",
+    "vision",
+    "video",
+    "multimodal",
+    "llama.cpp",
+    "qwen-vl",
+    "openai-compatible"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hgrh6268-lgtm/dsh-native-video.git"
+  },
+  "homepage": "https://github.com/hgrh6268-lgtm/dsh-native-video#readme",
+  "bugs": {
+    "url": "https://github.com/hgrh6268-lgtm/dsh-native-video/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "INSTALL.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs/*.md",
+    "examples/*.json",
+    "examples/*.yml",
+    "examples/*.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings-models"
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "pathPrefix": "/plugin/native-video",
+  "upstream": "http://127.0.0.1:8086",
+  "upstreams": [
+    "http://127.0.0.1:8080",
+    "http://127.0.0.1:8086"
+  ],
+  "listenHost": "127.0.0.1",
+  "listenPort": 8799,
+  "maxInlineBytes": 134217728,
+  "maxMediaBytes": 134217728,
+  "upstreamBodyLimitBytes": 104857600,
+  "contextTokens": 0,
+  "allowLoopbackMediaUrls": false,
+  "mediaPartTypes": {
+    "mp4": "video_url",
+    "m4v": "video_url",
+    "mov": "video_url",
+    "webm": "video_url",
+    "mkv": "video_url",
+    "avi": "video_url",
+    "mpg": "video_url",
+    "mpeg": "video_url",
+    "ogv": "video_url",
+    "3gp": "video_url",
+    "ts": "video_url",
+    "m2ts": "video_url",
+    "flv": "video_url",
+    "wmv": "video_url"
+  },
+  "mediaLabels": {},
+  "customCategories": [],
+  "categoryOf": {},
+  "models": [],
+  "mediaTtlMs": 1800000,
+  "logFile": "%DSH_HOME%\\logs\\native-video.log",
+  "debugDump": false
+}
