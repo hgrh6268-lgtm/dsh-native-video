@@ -116,6 +116,14 @@ git clone https://github.com/hgrh6268-lgtm/dsh-native-video.git
 Then **Add plugin → Local directory** and pick the cloned folder. The repository
 root is the installable bundle.
 
+### Upgrading from `@local/dsh-native-video`
+
+The public release uses the package id `dsh-native-video`. If you installed the
+earlier development copy (`@local/dsh-native-video`), remove or disable it
+before adding this one: both bundles register the same loader row id
+(`native-video`), so they must not be enabled together. Your settings file
+(`$DSH_HOME/native-video/settings.json`) is compatible and is reused.
+
 ## Configure
 
 1. **Settings → Models → Add model provider → Custom model API**.

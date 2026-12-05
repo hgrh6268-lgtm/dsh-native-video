@@ -57,6 +57,12 @@ git clone https://github.com/hgrh6268-lgtm/dsh-native-video.git
 > 如果找不到“添加插件”，也可以直接对 DSH 里的 Agent 说：
 > “把 `D:\dsh-plugins\dsh-native-video` 这个目录作为插件安装进来。”
 
+### 从开发版升级
+
+如果你装过早期的开发版 `@local/dsh-native-video`，请先删除或停用它，再安装
+公开版：两个包的加载器行 id 都是 `native-video`，不能同时启用。设置文件
+`%DSH_HOME%\native-video\settings.json` 兼容，会继续沿用。
+
 ## 三、配置模型提供方
 
 1. 打开 **设置 → 模型**，点 **添加模型提供方 → 自定义模型 API**。

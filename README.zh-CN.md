@@ -99,6 +99,13 @@ git clone https://github.com/hgrh6268-lgtm/dsh-native-video.git
 然后在 **添加插件 → 本地目录** 里选中克隆下来的文件夹。仓库根目录本身就是
 可安装的插件包。
 
+### 从 `@local/dsh-native-video` 升级
+
+公开版的包名是 `dsh-native-video`。如果你装过早期的开发版
+（`@local/dsh-native-video`），请先删除或停用它，再安装这个版本：两个包的
+加载器行 id 都是 `native-video`，不能同时启用。设置文件
+（`$DSH_HOME/native-video/settings.json`）兼容，会继续沿用。
+
 ## 配置
 
 1. 打开 **设置 → 模型 → 添加模型提供方 → 自定义模型 API**。

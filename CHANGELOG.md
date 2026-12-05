@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.2 — 2026-12-05
+
+- Documented migration from the development package
+  `@local/dsh-native-video`: both bundles use the loader row id `native-video`,
+  so the old one must be removed or disabled before installing the public
+  package. No runtime changes.
+
 ## 1.1.1 — 2026-12-05
 
 First public release.
